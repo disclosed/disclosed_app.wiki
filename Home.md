@@ -11,6 +11,6 @@ There are two problems with this:
 1. It is difficult for someone with no programming background to extract and work with this data.
 2. It is even more difficult to get access to the big picture (contracts and vendors across agencies)
 
-Disclosed.ca uses web scraping to 
+Disclosed.ca uses web scraping to make the contract data available through `csv` files and through a simple search engine on `http://disclosed.ca/`.
 
 Hopefully one day this data will be available through the government's [Open Data website](http://data.gc.ca/data/en/dataset). More on that: http://data.gc.ca/eng/canadas-action-plan-open-government
