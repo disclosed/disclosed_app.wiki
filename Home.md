@@ -1,6 +1,6 @@
 ## About the project
 
-Disclosed.ca is a web application that collects and publishes data sets for third party contracts awarded by the Canadian Government.
+Disclosed.ca is a web application that collects and publishes data sets for third party contracts awarded by agencies within the Canadian Government.
 
 On March 23, 2004 the [Proactive Disclosure Policy](http://www.tbs-sct.gc.ca/pd-dp/index-eng.asp) was introduced, requiring every government agency to publish information about third party contracts over $10,000. 
 
