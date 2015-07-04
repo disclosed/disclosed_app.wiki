@@ -63,6 +63,10 @@ True if the contract data did not pass validations. We still store contracts tha
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png)
 
+Contract information is published per quarter.
+
+![http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png)
+
 References: 
 
 http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#cha4  The official schema requirements, published by the Treasury Board.
