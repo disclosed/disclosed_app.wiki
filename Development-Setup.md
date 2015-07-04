@@ -9,9 +9,9 @@ Create the database.
 
     bin/rake db:create
 
-Download the latest contract data backup. 
+Download the latest contract data backup into the `tmp` folder
 
-    wget http://disclosed.s3.amazonaws.com/2014-12-24_disclosed_backup.sql
+    wget http://disclosed.s3.amazonaws.com/2014-12-24_disclosed_backup.sql tmp
 
 Load dump of contract data.
 
