@@ -32,19 +32,11 @@ The contract's reference number.
 Ex: "45355700"
 
 raw_contract_period: string - required
-Every contract has a contract period. This field stores the string containing the contract period as it appears on the site, because parsing this raw contract period into a start_date and end_date may be difficult.
+Contract period or delivery date. For a goods contract, the delivery date is the date the goods are delivered. For a services contract it is the period of time over which the services are provided. For example, from April 1 to August 31, 2008.
 Ex: "2015/03/31 to 2016/03/31" or "June, 2015 to August 2016"
 
-start_date: date
-The start date of the contract period. Parsed from raw_contract_period.
-Ex: 2015-03-31
-
-end_date: date
-The start date of the contract period. Parsed from raw_contract_period.
-Ex: 2016-03-31
-
 effective_date: date
-A third date published with all contracts. Not sure what this means exactly, but it's worth storing. :)
+The contract date. 
 Ex: 2016-03-31
 
 value: integer
