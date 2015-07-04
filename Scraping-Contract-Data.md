@@ -31,7 +31,7 @@ reference_number: string
 The contract's reference number.
 Ex: "45355700"
 
-raw_contract_period: string - required
+raw_contract_period: string
 Contract period or delivery date. For a goods contract, the delivery date is the date the goods are delivered. For a services contract it is the period of time over which the services are provided. For example, from April 1 to August 31, 2008.
 Ex: "2015/03/31 to 2016/03/31" or "June, 2015 to August 2016"
 
@@ -50,6 +50,15 @@ Ex: "6099 Net increases or decreases in other SPA's"
 comments: string
 Standardized comment. See guidelines: http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#appB
 Ex: "Connecting Youth with Nature"
+
+agency_id: integer
+Foreign key linking this contract to an Agency.
+
+last_scraped_on: timestamp
+The datetime for the last time this contract was scraped.
+
+needs_scrubbing: boolean
+True if the contract data did not pass validations. We still store contracts that do not pass validations so that we can scrub the data later.
 ```
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png)
