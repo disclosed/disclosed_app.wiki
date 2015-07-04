@@ -40,8 +40,8 @@ The contract date.
 Ex: 2016-03-31
 
 value: integer
-The $ amount of the contract in 10000s of dollars.
-Ex: 1   # represents $10,000
+The $ amount of the contract in 1000s of dollars.
+Ex: 10   # represents $10,000
 
 description: string
 Description of work. Starts with a an 'Economic Object Code'. See: http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#appC
