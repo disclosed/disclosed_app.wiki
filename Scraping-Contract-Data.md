@@ -69,7 +69,7 @@ Contract information is published per quarter.
 
 ## Scraper Classes
 
-The scraper classes are in `/scrapers/AGENCY_NAME/`
+The scraper classes are in `/lib/scrapers/AGENCY_NAME/`
 
 ### `Scrapers::XYZAgency::Scraper`
 
