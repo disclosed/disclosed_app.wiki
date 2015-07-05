@@ -67,6 +67,30 @@ Contract information is published per quarter.
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png)
 
+## Scraper Classes
+
+The scraper classes are in `/scrapers/AGENCY_NAME/`
+
+### `Scrapers::XYZAgency::Scraper`
+
+
+```ruby
+quarters = Scrapers::Pc::Scraper.contracts_for_quarter
+#=> [
+  { vendor_name: "KONE INC.",
+    reference_number: "45340584",
+    effective_date: <#Date>,
+    raw_contract_period: "2014/03/31 to 2015/03/31",
+    url: "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4&oqCONTRACT_ID=43649"
+    value: 17687,
+    description: "665 Other equipment (specify)",
+    comments: "Elevator Maintenance"
+  },
+  {...}
+]
+
+```
+
 References: 
 
 http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#cha4  The official schema requirements, published by the Treasury Board.
