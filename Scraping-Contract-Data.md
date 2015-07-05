@@ -79,12 +79,12 @@ The scraper classes are grouped by agency. Every agency needs its own scraper. `
 
 The scraper class must implement two methods:
 
-#### `.contracts_for_quarter`
+#### `#contracts`
 
 Takes in a quarter and returns an array of hashes containing contract data for that quarter.
 
 ```ruby
-Scrapers::Pc::Scraper.contracts_for_quarter(Quarter.parse("2013q4"))
+Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts
 #=> [
   { vendor_name: "KONE INC.",
     reference_number: "45340584",
@@ -100,6 +100,13 @@ Scrapers::Pc::Scraper.contracts_for_quarter(Quarter.parse("2013q4"))
 ]
 
 ```
+
+The method takes in a Range as a parameter to specify which contracts to scrape from the quarter. For example, to scrape all contracts from the 11th contract onward:
+
+```
+Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts(10..-1)
+```
+
 
 #### `.available_quarters`
 
