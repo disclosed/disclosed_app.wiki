@@ -54,6 +54,10 @@ Ex: "Connecting Youth with Nature"
 agency_id: integer
 Foreign key linking this contract to an Agency.
 
+quarter: string
+The quarter this contract was published.
+Ex: "2013q4"
+
 last_scraped_on: timestamp
 The datetime for the last time this contract was scraped.
 
@@ -69,13 +73,18 @@ Contract information is published per quarter.
 
 ## Scraper Classes
 
-The scraper classes are in `/lib/scrapers/AGENCY_NAME/`
+The scraper classes are grouped by agency. Every agency needs its own scraper. `/lib/scrapers/AGENCY_NAME/`
 
 ### `Scrapers::XYZAgency::Scraper`
 
+The scraper class must implement two methods:
+
+#### `.contracts_for_quarter`
+
+Takes in a quarter and returns an array of hashes containing contract data for that quarter.
 
 ```ruby
-quarters = Scrapers::Pc::Scraper.contracts_for_quarter
+Scrapers::Pc::Scraper.contracts_for_quarter(Quarter.parse("2013q4"))
 #=> [
   { vendor_name: "KONE INC.",
     reference_number: "45340584",
@@ -84,11 +93,21 @@ quarters = Scrapers::Pc::Scraper.contracts_for_quarter
     url: "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4&oqCONTRACT_ID=43649"
     value: 17687,
     description: "665 Other equipment (specify)",
-    comments: "Elevator Maintenance"
+    comments: "Elevator Maintenance",
+    quarter: "2013q4"
   },
   {...}
 ]
 
+```
+
+#### `.available_quarters`
+
+Return an Array of quarters for which the agency published data.
+
+```ruby
+Scrapers::Pc::Scraper.available_quarters
+#=> [<#Quarter>, <#Quarter>].
 ```
 
 References: 
