@@ -8,7 +8,7 @@ The full name of the agency.
 Ex: "Canada Revenue Agency"
 
 abbr: string - required
-The official abbreviation for the agency. Can be found in the url of the agency http://XYZ.gc.ca
+The official abbreviation for the agency. Can be found in the url of the agency http://XYZ.gc.ca. This can be 2-5 characters.
 Ex: "CRA"
 
 url: string - required
@@ -62,7 +62,7 @@ last_scraped_on: timestamp
 The datetime for the last time this contract was scraped.
 
 needs_scrubbing: boolean
-True if the contract data did not pass validations. We still store contracts that do not pass validations so that we can scrub the data later.
+This is set by the Contract model automatically if the model does not pass validations. We still store contracts that do not pass validations so that we can scrub the data later.
 ```
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png)
@@ -116,6 +116,28 @@ Return an Array of quarters for which the agency published data.
 Scrapers::Pc::Scraper.available_quarters
 #=> [<#Quarter>, <#Quarter>].
 ```
+
+## Writing a Scraper
+
+Here is a [list of all scrapers that need to be written](https://github.com/disclosed/disclosed_app/milestones/Kickstart%20Ruby%20scrapers).
+
+Pick one that interests you and comment on the github issue so others know you are working on it.
+
+Fork this repo and follow these [instructions to set up the development environment](https://github.com/disclosed/disclosed_app/wiki/Development-Setup).
+
+Generate a new scraper class and test case.
+
+    rails g scraper agency rcmp
+
+This will create the scraper class in `lib/scrapers/rcmp/scraper.rb`. You can now implement the `#contracts` and `.available_quarters` methods. Feel free to use Nokogiri or Wombat to write the scraper. Please focus on writing maintainable code.
+
+To test your scraper use `test/lib/scrapers/rcmp/scraper_test.rb`. You can run the tests through minitest directly or you can use guard.
+
+    bundle exec guard
+
+Once your test passes you can run the scraper on all quarters to see if it works for all contracts.
+
+    rake contracts:scrape[rcmp]
 
 References: 
 
