@@ -31,7 +31,7 @@ The full name of the agency.
 Ex: "Canada Revenue Agency"
 
 abbr: string - required
-The official abbreviation for the agency. Can be found in the url of the agency http://XYZ.gc.ca. This can be 2-5 characters.
+The official abbreviation for the agency. Can be found in the url of the agency http://XYZ.gc.ca.
 Ex: "CRA"
 
 url: string - required
