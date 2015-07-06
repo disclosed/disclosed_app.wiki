@@ -116,8 +116,7 @@ Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts
     url: "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4&oqCONTRACT_ID=43649"
     value: 17687,
     description: "665 Other equipment (specify)",
-    comments: "Elevator Maintenance",
-    quarter: "2013q4"
+    comments: "Elevator Maintenance"
   },
   {...}
 ]
