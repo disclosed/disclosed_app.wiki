@@ -1,3 +1,26 @@
+## Writing a Scraper
+
+Here is a [list of all scrapers that need to be written](https://github.com/disclosed/disclosed_app/milestones/Kickstart%20Ruby%20scrapers).
+
+Pick one that interests you and comment on the github issue so others know you are working on it.
+
+Fork this repo and follow these [instructions to set up the development environment](https://github.com/disclosed/disclosed_app/wiki/Development-Setup).
+
+Generate a new scraper class and test case.
+
+    rails g scraper agency rcmp
+
+This will create the scraper class in `lib/scrapers/rcmp/scraper.rb`. You can now implement the `#contracts` and `.available_quarters` methods. Feel free to use Nokogiri or Wombat to write the scraper. Please focus on writing maintainable code. Read below for more info on these methods and the schema.
+
+To test your scraper use `test/lib/scrapers/rcmp/scraper_test.rb`. You can run the tests through minitest directly or you can use guard.
+
+    bundle exec guard
+
+Once your test passes you can run the scraper on all quarters to see if it works for all contracts.
+
+    rake contracts:scrape[rcmp]
+
+
 ## Schema
 
 #### Agency
@@ -117,27 +140,7 @@ Scrapers::Pc::Scraper.available_quarters
 #=> [<#Quarter>, <#Quarter>].
 ```
 
-## Writing a Scraper
 
-Here is a [list of all scrapers that need to be written](https://github.com/disclosed/disclosed_app/milestones/Kickstart%20Ruby%20scrapers).
-
-Pick one that interests you and comment on the github issue so others know you are working on it.
-
-Fork this repo and follow these [instructions to set up the development environment](https://github.com/disclosed/disclosed_app/wiki/Development-Setup).
-
-Generate a new scraper class and test case.
-
-    rails g scraper agency rcmp
-
-This will create the scraper class in `lib/scrapers/rcmp/scraper.rb`. You can now implement the `#contracts` and `.available_quarters` methods. Feel free to use Nokogiri or Wombat to write the scraper. Please focus on writing maintainable code.
-
-To test your scraper use `test/lib/scrapers/rcmp/scraper_test.rb`. You can run the tests through minitest directly or you can use guard.
-
-    bundle exec guard
-
-Once your test passes you can run the scraper on all quarters to see if it works for all contracts.
-
-    rake contracts:scrape[rcmp]
 
 References: 
 
