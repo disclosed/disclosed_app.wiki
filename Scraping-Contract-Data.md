@@ -81,6 +81,8 @@ quarter: string
 The quarter this contract was published.
 Ex: "2013q4"
 
+--- the attributes below are set by the SaveContractFromScraper interactor. no need to return them from the scraper. ---
+
 last_scraped_on: timestamp
 The datetime for the last time this contract was scraped.
 
