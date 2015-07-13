@@ -74,14 +74,15 @@ comments: string
 Standardized comment. See guidelines: http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#appB
 Ex: "Connecting Youth with Nature"
 
-agency_id: integer
-Foreign key linking this contract to an Agency.
 
 quarter: string
 The quarter this contract was published.
 Ex: "2013q4"
 
 --- the attributes below are set by the SaveContractFromScraper interactor. no need to return them from the scraper. ---
+
+agency_id: integer
+Foreign key linking this contract to an Agency.
 
 last_scraped_on: timestamp
 The datetime for the last time this contract was scraped.
