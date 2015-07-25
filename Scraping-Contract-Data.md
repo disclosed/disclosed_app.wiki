@@ -16,9 +16,9 @@ To test your scraper use `test/lib/scrapers/rcmp/scraper_test.rb`. You can run t
 
     bundle exec guard
 
-Once your test passes you can run the scraper on all quarters to see if it works for all contracts.
+Once your test passes you can run the scraper to see if it works for all contracts.
 
-    rake contracts:scrape[rcmp]
+    bin/rake contracts:scrape
 
 
 ## Schema
@@ -74,12 +74,11 @@ comments: string
 Standardized comment. See guidelines: http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=14676#appB
 Ex: "Connecting Youth with Nature"
 
-
-quarter: string
-The quarter this contract was published.
-Ex: "2013q4"
-
 --- the attributes below are set by the SaveContractFromScraper interactor. no need to return them from the scraper. ---
+
+report_url: string
+The url of the report where this contract was published.
+Ex: "http://www.telefilm.ca/en/telefilm/corporate-publications/contracts-reports/2014/2014D.php"
 
 agency_id: integer
 Foreign key linking this contract to an Agency.
@@ -93,7 +92,7 @@ This is set by the Contract model automatically if the model does not pass valid
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_contract_screenshot.png)
 
-Contract information is published per quarter.
+Contract information is published every quarter in a report.
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png)
 
@@ -110,7 +109,7 @@ The scraper class must implement two methods:
 Takes in a quarter and returns an array of hashes containing contract data for that quarter.
 
 ```ruby
-Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts
+Scrapers::Pc::Scraper.new(Report.new("pc", "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4")).contracts
 #=> [
   { vendor_name: "KONE INC.",
     reference_number: "45340584",
