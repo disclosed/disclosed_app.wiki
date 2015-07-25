@@ -156,6 +156,8 @@ When you are writing the scraper it may be useful to try out different selectors
 })();
 ```
 
+![https://s3.amazonaws.com/disclosed/public/20150725_jquery_chrome_dev_tools.png](Using jQuery in the chrome dev tools)
+
 
 References: 
 
