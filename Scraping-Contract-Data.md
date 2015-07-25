@@ -143,6 +143,14 @@ Scrapers::Pc::Scraper.reports
 
 ## Tips
 
+### Nokogiri tutorial
+
+This is a great tutorial / reference for how to use Nokogiri.
+
+http://ruby.bastardsbook.com/chapters/html-parsing/
+
+### Use jQuery in the chrome console to find selectors
+
 When you are writing the scraper it may be useful to try out different selectors in the Chrome Dev Tools console using jQuery. The problem is some of the sites do not load jQuery. To work around this you can dynamically load jQuery into the site by pasting this into the dev tools console:
 
 ```js
@@ -157,6 +165,7 @@ When you are writing the scraper it may be useful to try out different selectors
 ```
 
 ![Using jQuery in the chrome dev tools](https://s3.amazonaws.com/disclosed/public/20150725_jquery_chrome_dev_tools.png)
+
 
 
 References: 
