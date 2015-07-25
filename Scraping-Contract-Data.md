@@ -141,6 +141,21 @@ Scrapers::Pc::Scraper.reports
 #=> [<#Scrapers::Report>, <#Scrapers::Report>].
 ```
 
+## Tips
+
+When you are writing the scraper it may be useful to try out different selectors in the Chrome Dev Tools console using jQuery. The problem is some of the sites do not load jQuery. To work around this you can dynamically load jQuery into the site by pasting this into the dev tools console:
+
+```js
+//Load jQuery library using plain JavaScript
+(function(){
+  var newscript = document.createElement('script');
+     newscript.type = 'text/javascript';
+     newscript.async = true;
+     newscript.src = 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.1/jquery.min.js';
+  (document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(newscript);
+})();
+```
+
 
 References: 
 
