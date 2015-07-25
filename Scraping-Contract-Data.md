@@ -133,29 +133,14 @@ Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts(10..-1)
 ```
 
 
-#### `.available_quarters`
+#### `.reports`
 
 Return an Array of quarters for which the agency published data.
 
 ```ruby
-Scrapers::Pc::Scraper.available_quarters
-#=> [<#Quarter>, <#Quarter>].
+Scrapers::Pc::Scraper.reports
+#=> [<#Scrapers::Report>, <#Scrapers::Report>].
 ```
-
-Table of Quarters
-
-Quarter | Date Range
---------| ----------
-2015q1  | 2015-04-01 - 2015-06-30
-2015q4  | 2015-01-01 - 2015-03-31
-2014q3  | 2014-10-01 - 2014-12-31
-2014q2  | 2014-07-01 - 2014-09-30
-2014q1  | 2014-04-01 - 2014-06-30
-2014q4  | 2014-01-01 - 2014-03-31
-2013q3  | 2013-10-01 - 2013-12-31
-2013q2  | 2013-07-01 - 2013-09-30
-2013q1  | 2013-04-01 - 2013-06-30
-2013q4  | 2013-01-01 - 2013-03-31
 
 
 References: 
