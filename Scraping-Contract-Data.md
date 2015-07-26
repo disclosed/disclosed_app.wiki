@@ -10,7 +10,7 @@ Generate a new scraper class and test case.
 
     bin/rails g scraper agency rcmp
 
-This will create the scraper class in `lib/scrapers/rcmp/scraper.rb`. You can now implement the `#contracts` and `.available_quarters` methods. Feel free to use Nokogiri or Wombat to write the scraper. Please focus on writing maintainable code. Read below for more info on these methods and the schema.
+This will create the scraper class in `lib/scrapers/rcmp/scraper.rb`. You can now implement the `#contracts` and `.reports` methods. Feel free to use Nokogiri or Wombat to write the scraper. Please focus on writing maintainable code. Read below for more info on these methods and the schema.
 
 To test your scraper use `test/lib/scrapers/rcmp/scraper_test.rb`. You can run the tests through minitest directly or you can use guard.
 
