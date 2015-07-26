@@ -100,13 +100,13 @@ The scraper classes are grouped by agency. Every agency needs its own scraper. `
 
 The scraper class must implement two methods:
 
-#### `#contracts`
+#### `#scrape_contract`
 
-Takes in a quarter and returns an array of hashes containing contract data for that quarter.
+Takes in a quarter and returns an array of hashes containing contract data for that contract.
 
 ```ruby
-Scrapers::Pc::Scraper.new(Report.new("pc", "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4")).contracts
-#=> [
+Scrapers::Pc::Scraper.new(notifier, Scrapers::Report.new("pc", "http://www.pc.gc.ca/apps/pdc/index_E.asp?oqYEAR=2013-2014&oqQUARTER=4")).contracts
+#=>
   { vendor_name: "KONE INC.",
     reference_number: "45340584",
     effective_date: <#Date>,
@@ -115,16 +115,23 @@ Scrapers::Pc::Scraper.new(Report.new("pc", "http://www.pc.gc.ca/apps/pdc/index_E
     value: 17687,
     description: "665 Other equipment (specify)",
     comments: "Elevator Maintenance"
-  },
-  {...}
-]
+  }
 
 ```
 
-The method takes in a Range as a parameter to specify which contracts to scrape from the quarter. For example, to scrape all contracts from the 11th contract onward:
+The method takes in a Range as a parameter to specify which contracts to scrape from the report. For example, to scrape all contracts from the 11th contract onward:
 
 ```
-Scrapers::Pc::Scraper.new(Quarter.parse("2013q4")).contracts(10..-1)
+Scrapers::Pc::Scraper.new(notifier, Scrapers::Report.new("pc", "http://www.pc.gc.ca/reports/1232).contracts(10..-1)
+```
+
+#### `#contract_urls`
+
+Returns the urls for the contract pages available in the #report.
+
+```ruby
+Scrapers::Xyz::Scraper.new(report).contract_urls
+#=> ["http://www.pc.gc.ca/disclosure/contracts/123", ...]
 ```
 
 
