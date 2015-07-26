@@ -92,7 +92,7 @@ Contract information is published every quarter in a report.
 
 ![http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png](http://disclosed.s3.amazonaws.com/public/20150704_sample_quarters_screenshot.png)
 
-## Scraper Classes
+## Scraper Methods
 
 The scraper classes are grouped by agency. Every agency needs its own scraper. `/lib/scrapers/AGENCY_NAME/`
 
