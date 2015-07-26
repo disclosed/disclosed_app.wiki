@@ -76,10 +76,6 @@ Ex: "Connecting Youth with Nature"
 
 --- the attributes below are set by the SaveContractFromScraper interactor. no need to return them from the scraper. ---
 
-report_url: string
-The url of the report where this contract was published.
-Ex: "http://www.telefilm.ca/en/telefilm/corporate-publications/contracts-reports/2014/2014D.php"
-
 agency_id: integer
 Foreign key linking this contract to an Agency.
 
