@@ -4,7 +4,7 @@ Here is a [list of all scrapers that need to be written](https://github.com/disc
 
 Pick one that interests you and comment on the github issue so others know you are working on it.
 
-Fork this repo and follow these [instructions to set up the development environment](https://github.com/disclosed/disclosed_app/wiki/Development-Setup).
+Go to https://github.com/disclosed/disclosed_app and fork the repo. Follow these [instructions to set up the development environment](https://github.com/disclosed/disclosed_app/wiki/Development-Setup).
 
 Generate a new scraper class and test case for the agency you picked.
 
