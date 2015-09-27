@@ -1,9 +1,12 @@
 Host: www.disclosed.ca   (careful, disclosed.ca points to another IP. redirection?)
 
-Capistrano
+Using Capistrano 3
 
     git push origin master
     bundle exec cap production deploy
+
+
+Log of commands that were run during the initial deployment setup
 
 ```
 curl -sSL https://get.rvm.io | bash -s stable
