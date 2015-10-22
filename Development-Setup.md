@@ -11,7 +11,7 @@ Create the database.
 
 Download the latest contract data backup into the `tmp` folder
 
-    wget http://disclosed.s3.amazonaws.com/2014-12-24_disclosed_backup.sql tmp
+    wget http://www.disclosed.ca/2015-10-22_disclosed_backup.sql tmp
 
 Load dump of contract data.
 
