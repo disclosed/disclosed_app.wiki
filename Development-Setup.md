@@ -8,6 +8,7 @@ Create your own `database.yml` from `config/database.example.yml`.
 Create the database.
 
     bin/rake db:create
+    bin/rake db:schema:load
 
 Download the latest contract data backup into the `tmp` folder
 
@@ -16,8 +17,4 @@ Download the latest contract data backup into the `tmp` folder
 Load dump of contract data.
 
     bin/rake db:data:load
-
-Run migrations. The schema dump you just loaded might be out of date with the latest schema.
-
-    bin/rake db:migrate
 
